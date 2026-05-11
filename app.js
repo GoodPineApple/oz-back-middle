@@ -26,6 +26,11 @@ const User = sqlDB.define("User", {
     allowNull: false,
   },
 });
+// try {
+//   await sqlDB.sync({ force: true });
+// } catch (error) {
+//   console.log(error);
+// }
 
 const usersToJSon = (users) => {
   return users.map((user) => {
